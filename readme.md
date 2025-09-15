@@ -1,6 +1,18 @@
-# dotkeeper
 
-Backup thy .files
+### dotkeeper
+
+
+- backup thy dotfiles safely and easily from thy home directory.  
+
+- saving for later ntg more
+
+---
+
+
+![DotKeeper Output](outputs/dot.png)
+
+
+## Usage
 
 ```bash
 # Make the script executable
